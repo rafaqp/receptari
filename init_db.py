@@ -1,3 +1,4 @@
+#! /usr/bin/env python3
 from app.database.connection import init_db
 from app.models.models import *
 
